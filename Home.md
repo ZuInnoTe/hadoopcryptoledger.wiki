@@ -6,6 +6,11 @@ It contains the following components:
 * [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
 
+Find here some HowTo-Guides:
+* Recommended practice: ELT process for analyzing blockchain data
+* Using Hive to analyze blockchain data
+* Use Spark to analyze blockchain data
+
 Potential future components:
 * A flume source to retrieve, validate and store a full cryptoledger, such as the Bitcoin blockchain, in HDFS
 
