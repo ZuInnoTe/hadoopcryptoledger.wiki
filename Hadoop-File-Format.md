@@ -9,7 +9,7 @@ Execute:
 
 git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
-You can build the application by changing to the directory hadoopcryptoledger and using the following command:
+You can build the application by changing to the directory hadoopcryptoledger/inputformat and using the following command:
 
 gradle clean build publishToMavenLocal
 
