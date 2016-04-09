@@ -7,6 +7,7 @@ It contains the following components:
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
 
 Find here some HowTo-Guides:
+* [[Count the number of transactions from files containing Bitcoin Blockchain data]]
 * Recommended practice: ELT process for analyzing blockchain data
 * Using Hive to analyze blockchain data
 * Use Spark to analyze blockchain data
