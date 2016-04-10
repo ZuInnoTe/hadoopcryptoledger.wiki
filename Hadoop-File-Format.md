@@ -16,3 +16,9 @@ gradle clean build publishToMavenLocal
 # Use
 * [[Count the number of transactions from files containing Bitcoin Blockchain data]]
 
+# Configure
+The following configuration options exist:
+* "io.file.buffer.size": Size of io Buffer. Defaults to 64K
+* "hadoopcryptoledger.bitcoinblockinputformat.maxblocksize": Maximum size of a Bitcoin block. Defaults (currently) to: 1M. If you see exceptions related to this in the log (e.g. due to changes in the Bitcoin blockchain) then increase this. 
+* "hadoopcryptoledger.bitcoinblockinputformat.filter.magic": A comma-separated list of valid magics to identify Bitcoin blocks in the blockchain data. Defaults to "F9BEB4D9" (Bitcoin main network). Other Possibilities are are (https://en.bitcoin.it/wiki/Protocol_documentation) F9BEB4D9 (Bitcoin main network), FABFB5DA (testnet) ,0B110907 (testnet), F9BEB4FE (namecoin) 
+* "hadoopcryptoledeger.bitcoinblockinputformat.usedirectbuffer": If true then DirectByteBuffer instead of HeapByteBuffer will be used. This option is experimental and defaults to "false".
