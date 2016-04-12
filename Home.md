@@ -8,6 +8,7 @@ It contains the following components:
 
 Find here some HowTo-Guides:
 * [[Count the number of transactions from files containing Bitcoin Blockchain data]]
+* [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
 * Recommended practice: ELT process for analyzing blockchain data
 * Using Hive to analyze blockchain data
 * Use Spark to analyze blockchain data
