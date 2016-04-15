@@ -9,7 +9,7 @@ It contains the following components:
 Find here some HowTo-Guides:
 * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
 * MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
-* [[Use Spark to count the number of ttransactions from files containing Bitcoin Blockchain data]]
+* [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
 * Recommended practice: ELT process for analyzing blockchain data
 * Using Hive to analyze blockchain data
 
