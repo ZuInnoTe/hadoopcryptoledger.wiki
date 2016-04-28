@@ -24,7 +24,10 @@ You can create any database in hive:
 create database blockchains;
 
 You can then create a table containing Bitcoin Blockchain data as follows:
+
 use blockchains;
+
+
 Create table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapreduce.lib.output.NullOutputFormat' LOCATION '/path/to/bitcoin/blockchain/files';
 
 The table has the following structure:
