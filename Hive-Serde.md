@@ -17,6 +17,7 @@ gradle clean build
 After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hive-1.0.0.jar
 
 You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hive-1.0.0.jar) and execute hive. Enter the following line every time you start hive:
+
 add jar /tmp/hadoopcryptoledger-hive-1.0.0.jar 
 
 You can create any database in hive:
