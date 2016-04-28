@@ -1,7 +1,53 @@
-This Hive Serde will be used to represent blocks and transactions from crypto ledgers, such as the Bitcoin Blockchain, as tables in Hive. These tables can then be joined with other tables containing other relevant information, such as stock market movements or weather patterns. The following Hive Serde are available
+This Hive Serde will be used to represent blocks and transactions from crypto ledgers, such as the Bitcoin Blockchain, as tables in Hive. These tables can then be joined with other tables containing other relevant information, such as stock market movements or weather patterns. The following Hive Serde is available
 
 * Bitcoin
- * BitcoinBlockHiveSerde: Represents information about BitcoinBlock(s) in a table. The identifier is hashMerkleRoot. Does NOT include the transactions.
- * BitcoinTransactionHiveSerde: Represents information about transactions. Can be linked to a BitcoinBlock table via block hashMerkleRoot
+ * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
+
+# Build 
+1. You need to build the hadoopcryptoledger library (see [[Hadoop File Format]])
+2. Execute 
+
+git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
+
+You can build the application by changing to the directory hadoopcryptoledger/hiveserde and using the following command:
+
+gradle clean build
+
+# Deploy
+After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hive-1.0.0.jar
+
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hive-1.0.0.jar) and execute hive. Enter the following line every time you start hive:
+add jar /tmp/hadoopcryptoledger-hive-1.0.0.jar 
+
+You can create any database in hive:
+
+create database blockchains;
+
+You can then create a table containing Bitcoin Blockchain data as follows:
+use blockchains;
+Create table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapreduce.lib.output.NullOutputFormat' LOCATION '/path/to/bitcoin/blockchain/files';
+
+The table has the following structure:
+
+describe BitcoinBlockchain;
+
+Output:
+```
+magicno             	binary              	from deserializer   
+blocksize           	int                 	from deserializer   
+version             	int                 	from deserializer   
+time                	int                 	from deserializer   
+bits                	binary              	from deserializer   
+nonce               	int                 	from deserializer   
+transactioncounter  	bigint              	from deserializer   
+hashprevblock       	binary              	from deserializer   
+hashmerkleroot      	binary              	from deserializer   
+transactions        	array<struct<version:int,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:bigint,txinscriptlength:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,locktime:int>>	from deserializer
+```
+
+# Use
+* [[Using Hive to analyze Bitcoin Blockchain data]]
+
+
     
 Hint: It is recommended to select the relevant transactions and blocks from the provided tables and do CTAS to store them in another table using a format suitable for analytics, such as ORC or Parquet.
