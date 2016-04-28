@@ -7,7 +7,7 @@ You can put it on your HDFS cluster by executing the following commands:
 
 hadoop fs -mkdir -p /user/cloudera/bitcoin/input
 
-hadoop fs -put ~./.bitcoin/blocks/*.dat /user/cloudera/bitcoin/input
+hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/cloudera/bitcoin/input
 
 After it has been copied you are ready to use the example.
 
