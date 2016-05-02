@@ -34,3 +34,13 @@ spark-submit --class org.zuinnote.spark.bitcoin.example.SparkBitcoinBlockCounter
 After the map/reduce job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
 hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
+
+
+#More Information
+Blog: https://snippetessay.wordpress.com/2016/04/17/using-apache-spark-to-analyze-the-bitcoin-blockchain/
+
+Understanding the structure of Bitcoin data:
+
+Blocks: https://en.bitcoin.it/wiki/Block
+
+Transactions: https://en.bitcoin.it/wiki/Transactions
