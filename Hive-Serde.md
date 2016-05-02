@@ -58,3 +58,10 @@ transactions        	array<struct<version:int,incounter:binary,outcounter:binary
 
     
 Hint: It is recommended to select the relevant transactions and blocks from the provided tables and do CTAS to store them in another table using a format suitable for analytics, such as ORC or Parquet.
+
+# More Information
+Understanding the structure of Bitcoin data:
+
+Blocks: https://en.bitcoin.it/wiki/Block
+
+Transactions: https://en.bitcoin.it/wiki/Transactions
