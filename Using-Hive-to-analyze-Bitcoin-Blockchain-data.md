@@ -40,5 +40,12 @@ select SUM(expout.value) FROM (select * from BitcoinBlockchain LATERAL VIEW expl
 Find more examples here:
 https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
 
+# More Information
 Find more information here:
 https://snippetessay.wordpress.com/2016/04/28/hive-bitcoin-analytics-on-blockchain-data-with-sql/
+
+Understanding the structure of Bitcoin data:
+
+Blocks: https://en.bitcoin.it/wiki/Block
+
+Transactions: https://en.bitcoin.it/wiki/Transactions
