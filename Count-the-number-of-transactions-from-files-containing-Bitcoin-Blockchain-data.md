@@ -37,3 +37,9 @@ hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
 
 #More Information
 Blog: https://snippetessay.wordpress.com/2016/04/10/analyzing-the-bitcoin-blockchain-using-the-hadoop-ecosystem-a-first-approach/
+
+Understanding the structure of Bitcoin data:
+
+Blocks: https://en.bitcoin.it/wiki/Block
+
+Transactions: https://en.bitcoin.it/wiki/Transactions
