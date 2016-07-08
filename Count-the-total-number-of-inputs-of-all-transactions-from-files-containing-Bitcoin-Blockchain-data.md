@@ -12,8 +12,7 @@ hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/cloudera/bitcoin/input
 After it has been copied you are ready to use the example.
 
 # Building the example
-1. You need to build the hadoopcryptoledger library (see [[Hadoop File Format]])
-2. Execute 
+Execute 
 
 git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
