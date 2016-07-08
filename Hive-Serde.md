@@ -4,8 +4,9 @@ This Hive Serde will be used to represent blocks and transactions from crypto le
  * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
 
 # Build 
-1. You need to build the hadoopcryptoledger library (see [[Hadoop File Format]])
-2. Execute 
+Note that the [[Hadoop File Format]] will soon be available on Maven Central, so that you do not need to build and publish it to Maven Local as described in the corresponding Wikipage.
+
+Execute 
 
 git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
@@ -15,7 +16,8 @@ gradle clean build
 
 # Deploy
 After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.0.jar
-It is assumed that you have build hadoopcryptoledger-fileformat-1.0.0.jar (or have downloaded it from the releases page)
+It is assumed that you have build hadoopcryptoledger-fileformat-1.0.0.jar 
+Alternatively you can download it from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
 You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.0.jar) and execute hive. Enter the following line every time you start hive:
 ```
