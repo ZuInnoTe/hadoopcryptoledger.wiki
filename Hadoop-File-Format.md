@@ -5,6 +5,8 @@ Basically this Hadoop file format is suitable for reading transactions and block
  * BitcoinTransactionInputFormat: Deserializes Bitcoin transactions into Java-Object(s). Each record is an object of class BitcoinTransaction. Transactions are identifiable by their double hash value (32 byte) as specified in the Bitcoin specification. This makes it easy to link inputs of other transaction to the originating transaction. They do not contain block header data. This make sense if you anyway want to analyse each transaction independently (e.g. if you want to do some analytics on the scripts within a transaction and combine the results later on).
 
 # Build 
+Note the Hadoop File Format will soon be available on Maven Central and you do not need to build and publish it to a local Maven anymore.
+
 Execute:
 
 git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
