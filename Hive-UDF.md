@@ -6,6 +6,7 @@ Currently the Hive UDF has the following functionality:
  * hclBitcoinTransactionHash: calculates the hash of a BitcoinTransaction and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
 
 # Build
+Note that the [[Hadoop File Format]], the [[Hive Serde]] and the Hive UDF [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22hadoopcryptoledger-fileformat%22) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
 git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
