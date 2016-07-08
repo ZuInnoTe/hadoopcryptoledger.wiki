@@ -15,7 +15,7 @@ gradle clean build
 
 # Deploy
 After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.0.jar
-It is assumed that you have build hadoopcryptoledger-fileformat-1.0.0.jar
+It is assumed that you have build hadoopcryptoledger-fileformat-1.0.0.jar (or have downloaded it from the releases page)
 
 You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.0.jar) and execute hive. Enter the following line every time you start hive:
 ```
