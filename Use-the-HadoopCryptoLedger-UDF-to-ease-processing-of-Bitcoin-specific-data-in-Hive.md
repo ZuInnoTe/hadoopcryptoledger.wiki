@@ -26,7 +26,7 @@ https://en.bitcoin.it/wiki/Script#Scripts
 Understanding the destination of Bitcoin addresses and why they cannot be compared with transactions occuring in the current financial system:
 https://en.bitcoin.it/wiki/From_address
 
-I will write soon more about this in a blog on analysing the Bitcoin Ecosystem using the HadoopCrytpoLedger library.
+I will write soon more about this in a blog on analysing the Bitcoin Ecosystem using the HadoopCryptoLedger library.
 
 Understanding the structure of Bitcoin data:
 
