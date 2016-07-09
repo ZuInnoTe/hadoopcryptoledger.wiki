@@ -27,5 +27,6 @@ add jar /tmp/hadoopcryptoledger-hiveudf-1.0.0.jar
 Furthermore, you need to add the UDF in Hive either as 
 * temporary functions - will be only available in the session (see SQL command here: https://github.com/ZuInnoTe/hadoopcryptoledger/blob/master/hiveudf/src/main/resources/deploy-udf-temporary.sql)
 * permanent functions - will always be available (see SQL command here: https://github.com/ZuInnoTe/hadoopcryptoledger/blob/master/hiveudf/src/main/resources/deploy-udf-permanent.sql)
+
 # Use 
 * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]]
