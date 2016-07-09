@@ -4,7 +4,7 @@ This Hive Serde will be used to represent blocks and transactions from crypto le
  * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
 
 # Build 
-Note that the [[Hadoop File Format]] and Hive Serde [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22hadoopcryptoledger-fileformat%22) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
+Note that the [[Hadoop File Format]] and Hive Serde [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
 Execute 
 
