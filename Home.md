@@ -22,3 +22,5 @@ Potential future components:
 
 Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
+
+Find here some [[release notes]]
