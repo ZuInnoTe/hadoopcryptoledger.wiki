@@ -6,6 +6,7 @@
  * Added further input parameter checks to UDFs
  * Increased default maximum block size to 2 MB. Please note that this is also configurable and can be set to higher/lower values
  * Added example for Spark2
+ * Added example for Spark DataFrame API / Spark SQL
 * ...
 
 # Release 1.0.0
