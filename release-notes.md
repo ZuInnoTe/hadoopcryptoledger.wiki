@@ -7,6 +7,7 @@
  * Increased default maximum block size to 2 MB. Please note that this is also configurable and can be set to higher/lower values
  * Added example for Spark2
  * Added example for Spark2 SparkSQL/Dataset API
+ * Hive Serde: Pass tblproperties to Configuration so that the BitcoinBlockInputFormat can be configured via tblproperties (e.g. hadoopcryptoledger.bitcoinblockinputformat.filter.magic)
 * ...
 
 # Release 1.0.0
