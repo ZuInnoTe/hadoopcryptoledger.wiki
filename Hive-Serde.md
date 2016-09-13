@@ -56,6 +56,8 @@ hashmerkleroot      	binary              	from deserializer
 transactions        	array<struct<version:int,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:bigint,txinscriptlength:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,locktime:int>>	from deserializer
 ```
 
+Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
+
 # Use
 * [[Using Hive to analyze Bitcoin Blockchain data]]
 
