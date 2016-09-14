@@ -30,7 +30,7 @@ Execute the following command (to execute it using a local master)
 
 spark-submit --class org.zuinnote.spark.bitcoin.example.SparkBitcoinBlockCounter --master local[8] ./build/libs/example-hcl-spark-bitcoinblock-0.1.0.jar /user/cloudera/bitcoin/input /user/cloudera/bitcoin/output
 
-After the map/reduce job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
+After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
 hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
 
