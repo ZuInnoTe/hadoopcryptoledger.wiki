@@ -11,6 +11,7 @@ Find here some HowTo-Guides:
 * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
 * MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
 * [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
+* [[Use Spark and Scala with Bitcoin Blockchain data]]
 * [[Using Hive to analyze Bitcoin Blockchain data]]
 * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]]
 * Recommended practice: ELT HIVE process for analyzing blockchain data
