@@ -20,7 +20,7 @@ You can build the application by changing to the directory hadoopcryptoledger/ex
 
 sbt clean assembly
 
-You will find the jar "example-hcl-spark-scala-bitcoinblock.jar" in ./target/scala-2.11
+You will find the jar "example-hcl-spark-scala-bitcoinblock.jar" in ./target/scala-2.10
 
 # Running the example
 
@@ -30,7 +30,7 @@ hadoop fs -rm -R /user/cloudera/bitcoin/output
 
 Execute the following command (to execute it using a local master)
 
-spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinBlockCounter --master local[8] ./target/scala-2.11/example-hcl-spark-scala-bitcoinblock.jar /user/cloudera/bitcoin/input /user/cloudera/bitcoin/output
+spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinBlockCounter --master local[8] ./target/scala-2.10/example-hcl-spark-scala-bitcoinblock.jar /user/cloudera/bitcoin/input /user/cloudera/bitcoin/output
 
 After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
