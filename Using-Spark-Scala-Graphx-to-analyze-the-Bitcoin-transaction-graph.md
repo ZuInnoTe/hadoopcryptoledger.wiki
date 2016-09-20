@@ -41,6 +41,7 @@ An example for such an output can be found here (vertexId,(receiving Bitcoin add
 (260013,(bitcoinaddress_77E84EAC6A7132B1E9267BA926EEA90F7FED9C74,5565))
 (385502,(bitcoinaddress_A92BA6F9C91233B6A4EC84DC04CDB7AF08246184,5136))
 
+Hint: You can put the addresses (without the prefix bitcoinaddress_) in popular Bitcoin explorers (e.g. https://blockchain.info) to get more details of the address.
 
 Of course, you can integrate other data together with the blockchain data or add to the edges in the Graph the amount for each transaction.
 
