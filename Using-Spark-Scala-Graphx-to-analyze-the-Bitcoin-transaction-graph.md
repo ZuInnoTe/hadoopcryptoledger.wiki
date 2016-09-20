@@ -35,11 +35,13 @@ spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransac
 After the Spark job has completed, you find the result within the console output of the spark-submit script.
 
 An example for such an output can be found here (vertexId,(receiving Bitcoin address, number of inputs)):
+```
 (26038,(bitcoinaddress_F4B004C3CA2E7F96F9FC5BCA767708967AF67A44,119539))
 (138462,(bitcoinaddress_8ED0DCFF2D3D8F6F6EDC244885EEAE895469D7BB,7938))
 (29231,(bitcoinaddress_2D6FE761506A0FBDCED503FDA7FB85C26ED1E76E,7784))
 (260013,(bitcoinaddress_77E84EAC6A7132B1E9267BA926EEA90F7FED9C74,5565))
 (385502,(bitcoinaddress_A92BA6F9C91233B6A4EC84DC04CDB7AF08246184,5136))
+```
 
 Hint: You can put the addresses (without the prefix bitcoinaddress_) in popular Bitcoin explorers (e.g. https://blockchain.info) to get more details of the address.
 
