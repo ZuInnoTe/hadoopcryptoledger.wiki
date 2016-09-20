@@ -1,5 +1,7 @@
-# Release 1.0.1
+# Release 1.2
 **This release is in progress and not yet released.**
+
+# Release 1.0.1
 
 * Bitcoin
  * Added Tests for UDFs
