@@ -5,7 +5,7 @@ It returns as a result from the graph the top 5 Bitcoin addresses in terms of nu
 It has successfully been tested with the Cloudera Quickstart VM 5.5, but other Hadoop distributions should work equally well. Spark 1.5 was used for testing.
 
 # Getting blockchain data
-You need to download and verify blockchain data using a tool. [Bitcoin Core](https://bitcoin.org/en/download) (use the most recent version!) has been used for this project. Once you have installed it then simply start it and let it download the whole blockchain (can take several hours). You need at least 70-100 GB free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .bitcoin/blocks/*.dat all the bitcoin data.
+You need to download and verify blockchain data using a tool. [Bitcoin Core](https://bitcoin.org/en/download) (use the most recent version!) has been used for this project. Once you have installed it, simply start it and let it download the whole blockchain (can take several hours). You need at least 70-100 GB free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .bitcoin/blocks/*.dat all the Bitcoin data.
 
 You can put it on your HDFS cluster by executing the following commands:
 
@@ -43,7 +43,7 @@ An example for such an output can be found here (vertexId,(receiving Bitcoin add
 (385502,(bitcoinaddress_A92BA6F9C91233B6A4EC84DC04CDB7AF08246184,5136))
 ```
 
-Hint: You can put the addresses (without the prefix bitcoinaddress_) in popular Bitcoin explorers (e.g. https://blockchain.info) to get more details of the address.
+Hint: You can put the addresses (without the prefix bitcoinaddress_) in popular Bitcoin explorers (e.g. https://blockchain.info) to get more details about the address.
 
 Of course, you can integrate other data together with the blockchain data or add to the edges in the Graph the amount for each transaction.
 
@@ -52,7 +52,7 @@ Of course, you can integrate other data together with the blockchain data or add
 
 Understanding the structure of Bitcoin data:
 
-Understanding the destination of Bitcoin addresses and why they cannot be compared with transactions occuring in the current financial system: https://en.bitcoin.it/wiki/From_address
+Understanding the destination of Bitcoin addresses and why they cannot be compared with transactions occurring in the current financial system: https://en.bitcoin.it/wiki/From_address
 
 Blocks: https://en.bitcoin.it/wiki/Block
 
