@@ -15,14 +15,14 @@ You can build the application by changing to the directory hadoopcryptoledger/hi
 gradle clean build
 
 # Deploy
-After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.0.jar
-It is assumed that you have build hadoopcryptoledger-fileformat-1.0.0.jar 
+After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.1.jar
+It is assumed that you have build hadoopcryptoledger-fileformat-1.0.1.jar 
 Alternatively you can download both from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
-You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.0.jar) and execute hive. Enter the following line every time you start hive:
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.1.jar) and execute hive. Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-fileformat-1.0.0.jar 
-add jar /tmp/hadoopcryptoledger-hiveserde-1.0.0.jar 
+add jar /tmp/hadoopcryptoledger-fileformat-1.0.1.jar 
+add jar /tmp/hadoopcryptoledger-hiveserde-1.0.1.jar 
 ```
 You can create any database in hive:
 ```
