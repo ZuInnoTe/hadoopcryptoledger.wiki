@@ -1,6 +1,12 @@
 # Release 1.2
 **This release is in progress and not yet released.**
 
+# Release 1.0.2
+**This release is in progress and not yet released.**
+* Bitcoin
+ * Added a new input format to work with transaction elements (input and outputs) - contribution by Márton Elek ([https://github.com/elek](https://github.com/elek))
+ * Added static code analyzer to project (based on Sonarqube.com)
+
 # Release 1.0.1
 
 * Bitcoin
