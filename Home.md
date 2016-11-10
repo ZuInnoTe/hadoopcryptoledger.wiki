@@ -26,6 +26,6 @@ Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
 
 Find here the status from the static code analyzer platform:
-* hhttps://sonarqube.com/dashboard?id=ZuInnoTe%3Ahadoopcryptoledger
+* https://sonarqube.com/dashboard?id=ZuInnoTe%3Ahadoopcryptoledger
 
 Find here some [[release notes]]
