@@ -25,4 +25,7 @@ Potential future components:
 Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
 
+Find here the status from the static code analyzer platform:
+* https://sonarqube.com/dashboard/index/1191183
+
 Find here some [[release notes]]
