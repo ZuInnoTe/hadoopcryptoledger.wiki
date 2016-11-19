@@ -15,6 +15,7 @@ Find here some HowTo-Guides:
 * [[Using Hive to analyze Bitcoin Blockchain data]]
 * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]]
 * [[Using Spark+Scala+Graphx to analyze the Bitcoin transaction graph]]
+* [[Use HadoopCrytoLedger library as Spark datasource]]
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
