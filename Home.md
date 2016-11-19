@@ -6,6 +6,7 @@ It contains the following components:
 * [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
 * [[Hive UDF]] for providing CryptoLedger specific functionality to facilitate working with them in Hive
+* [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
 
 Find here some HowTo-Guides:
 * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
