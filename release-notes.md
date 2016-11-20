@@ -2,7 +2,6 @@
 **This release is in progress and not yet released.**
 
 # Release 1.0.2
-**This release is in progress and not yet released.**
 * Bitcoin
  * Added a new input format to work with transaction elements (input and outputs) - contribution by Márton Elek ([https://github.com/elek](https://github.com/elek))
  * Added a Spark Datasource ([spark-hadoopcryptoledger-ds](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds)) available on https://spark-packages.org/
