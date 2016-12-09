@@ -32,7 +32,7 @@ hadoop jar ./build/libs/example-hcl-mr-bitcoinblock-0.1.0.jar org.zuinnote.hadoo
 
 After the map/reduce job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
-hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
+hadoop fs -cat /user/cloudera/bitcoin/output/part-r-00000
 
 #More Information
 Blog: https://snippetessay.wordpress.com/2016/04/10/analyzing-the-bitcoin-blockchain-using-the-hadoop-ecosystem-a-first-approach/
