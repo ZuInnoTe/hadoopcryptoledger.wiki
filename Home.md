@@ -3,7 +3,7 @@ Welcome to the hadoopcryptoledger wiki!
 hadoopcryptoledger is a library for processing crypto ledgers, such as the Bitcoin blockchain, on Hadoop and ecosystem components (e.g. Spark/Hive). It allows you analysing them and combining them with other data, such as stock markets, criminal evidence or weather patterns.
 
 It contains the following components:
-* [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS. This format supports the original mapreduce api (mapred.*) and the alternative mapreduce api (mapreduce.*)
+* [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS. This format supports the original mapreduce api (mapred.\*) and the alternative mapreduce api (mapreduce.\*)
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
 * [[Hive UDF]] for providing CryptoLedger specific functionality to facilitate working with them in Hive
 * [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
