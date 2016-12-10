@@ -5,6 +5,7 @@
 # Release 1.0.3
 * Bitcoin
   * Support for original mapred and new mapreduce API. Note this changes the package structure, see examples.
+
 # Release 1.0.2
 * Bitcoin
  * Added a new input format to work with transaction elements (input and outputs) - contribution by Márton Elek ([https://github.com/elek](https://github.com/elek))
