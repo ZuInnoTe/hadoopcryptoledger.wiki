@@ -6,9 +6,9 @@ It contains the following components:
 * [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS. This format supports the original mapreduce api (mapred.\*) and the alternative mapreduce api (mapreduce.\*)
  * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/inputformat/javadoc-latest/javadoc/), [Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/inputformat/tests-latest/tests)
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
- * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveserde/javadoc-latest/javadoc/), [Test Results](https://zuinnote.github.io/hiveserde/tests/inputformat/tests-latest/tests)
+ * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveserde/javadoc-latest/javadoc/), [Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveserde/tests-latest/tests)
 * [[Hive UDF]] for providing CryptoLedger specific functionality to facilitate working with them in Hive
- * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Test Results](https://zuinnote.github.io/hiveudf/tests/inputformat/tests-latest/tests)
+ * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveudf/tests-latest/tests)
 * [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
 
 Find here some HowTo-Guides:
