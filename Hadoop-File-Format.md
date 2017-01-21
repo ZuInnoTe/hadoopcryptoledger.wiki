@@ -13,7 +13,7 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/inputformat and using the following command:
 
-gradle clean build publishToMavenLocal
+../gradlew clean build publishToMavenLocal
 
 # Use
 * [[Count the number of transactions from files containing Bitcoin Blockchain data]]
