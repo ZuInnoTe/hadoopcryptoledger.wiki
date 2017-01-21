@@ -12,7 +12,7 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/hiveudf and using the following command:
 
-gradle clean build
+../gradlew clean build
 
 # Deploy
 Before you can deploy the Hive UDF you need to deploy the [[Hive Serde]].
