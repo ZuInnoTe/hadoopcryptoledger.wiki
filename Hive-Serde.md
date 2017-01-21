@@ -12,7 +12,7 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/hiveserde and using the following command:
 
-gradle clean build
+../gradlew clean build
 
 # Deploy
 After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.3.jar
