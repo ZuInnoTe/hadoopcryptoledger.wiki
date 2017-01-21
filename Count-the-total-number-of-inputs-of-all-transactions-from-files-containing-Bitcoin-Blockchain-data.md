@@ -18,7 +18,7 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/examples/mapreduce-bitcointransaction and using the following command:
 
-gradle clean build
+../gradlew clean build
 
 # Running the example
 
