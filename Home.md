@@ -33,4 +33,6 @@ Find here the status from the continuous integration (CI) platform:
 Find here the status from the static code analyzer platform:
 * https://sonarqube.com/dashboard?id=ZuInnoTe%3Ahadoopcryptoledger
 
+Find here the [OpenHub report](https://www.openhub.net/p/hadoopcryptoledger).
+
 Find here some [[release notes]]
