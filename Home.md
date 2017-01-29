@@ -32,7 +32,7 @@ Find here the status from the continuous integration (CI) platform:
 
 Find here the status from the static code analyzer platform:
 * Sonarqube: https://sonarqube.com/dashboard?id=ZuInnoTe%3Ahadoopcryptoledger
-* Codacy: https://www.codacy.com/app/jornfranke/hadoopcryptoledger
+* Codacy (includes also Scala): https://www.codacy.com/app/jornfranke/hadoopcryptoledger
 
 Find here the [OpenHub report](https://www.openhub.net/p/hadoopcryptoledger).
 
