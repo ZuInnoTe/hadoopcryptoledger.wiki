@@ -2,6 +2,12 @@
 **This release is in progress and not yet released.**
 
 
+# Release 1.0.4
+**This release is in progress and not yet released.**
+* This is a quality assurance release
+ * Added various unit tests, integration tests
+ * Fixed issues reported by static analysis tools
+
 # Release 1.0.3
 * Bitcoin
   * Support for original mapred and new mapreduce API. Note this changes the package structure, see examples.
