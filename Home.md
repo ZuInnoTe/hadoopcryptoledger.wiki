@@ -40,3 +40,5 @@ Find here some [[release notes]]
 
 [![Build Status](https://travis-ci.org/ZuInnoTe/hadoopcryptoledger.svg?branch=master)](https://travis-ci.org/ZuInnoTe/hadoopcryptoledger)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/ae5ca59379ca47c28dc065bd2a1064b4)](https://www.codacy.com/app/jornfranke/hadoopcryptoledger?utm_source=github.com&utm_medium=referral&utm_content=ZuInnoTe/hadoopcryptoledger&utm_campaign=badger)
+
+Join us on [Gitter.im](https://gitter.im/zuinnote/hadoopcryptoledger)
