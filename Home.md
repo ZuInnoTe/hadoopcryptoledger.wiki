@@ -11,6 +11,8 @@ It contains the following components:
  * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveudf/tests-latest/tests/test)
 * [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
 
+Currently supported JDKs: 7 and 8.
+
 Find here some HowTo-Guides:
 * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
 * MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
