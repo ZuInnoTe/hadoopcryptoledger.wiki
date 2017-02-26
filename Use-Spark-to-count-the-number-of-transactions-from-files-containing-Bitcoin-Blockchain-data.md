@@ -18,7 +18,9 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/examples/spark-bitcoinblock and using the following command:
 
-../gradlew clean build
+../gradlew clean build integrationTest
+
+This will execute also the integration tests validating the readiness of the application
 
 # Running the example
 
