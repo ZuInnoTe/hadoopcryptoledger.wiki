@@ -36,7 +36,7 @@ hadoop fs -rm -R /user/cloudera/bitcoin/output
 
 Execute the following command (to execute it using a local master)
 
-spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/cloudera/bitcoin/input
+spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/cloudera/bitcoin/input /user/cloudera/bitcoin/output
 
 After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
