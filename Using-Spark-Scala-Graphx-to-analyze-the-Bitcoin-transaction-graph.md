@@ -32,7 +32,9 @@ Execute the following command (to execute it using a local master)
 
 spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/cloudera/bitcoin/input
 
-After the Spark job has completed, you find the result within the console output of the spark-submit script.
+After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
+
+hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
 
 An example for such an output can be found here (vertexId,(receiving Bitcoin address, number of inputs)):
 ```
