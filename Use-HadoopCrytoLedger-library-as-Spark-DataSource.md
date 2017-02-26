@@ -18,7 +18,9 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/examples/scala-spark-datasource-bitcoinblock and using the following command:
 
-sbt clean assembly
+sbt clean assembly test it:test
+
+This will also execute the integration tests
 
 You will find the jar "example-hcl-spark-scala-ds-bitcoinblock.jar" in ./target/scala-2.10
 
@@ -32,7 +34,9 @@ Execute the following command (to execute it using a local master)
 
 spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinBlockDataSource --master local[8] ./target/scala-2.10/example-hcl-spark-scala-ds-bitcoinblock.jar /user/cloudera/bitcoin/input 
 
-After the Spark job has completed, you will find the result in the output of the spark-summit command
+After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
+
+hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
 
 #More Information
 
