@@ -18,7 +18,9 @@ git clone https://github.com/ZuInnoTe/hadoopcryptoledger.git hadoopcryptoledger
 
 You can build the application by changing to the directory hadoopcryptoledger/examples/spark-scala-bitcoinblock and using the following command:
 
-sbt clean assembly
+sbt clean assembly test it:test
+
+This will also execute the integration tests
 
 You will find the jar "example-hcl-spark-scala-bitcoinblock.jar" in ./target/scala-2.10
 
