@@ -52,6 +52,8 @@ Of course, you can integrate other data together with the blockchain data or add
 
 #More Information
 
+Blog: https://snippetessay.wordpress.com/2016/09/20/sparkscalagraphx-analyzing-the-bitcoin-transaction-graph/
+
 Understanding the structure of Bitcoin data:
 
 Understanding the destination of Bitcoin addresses and why they cannot be compared with transactions occurring in the current financial system: https://en.bitcoin.it/wiki/From_address
