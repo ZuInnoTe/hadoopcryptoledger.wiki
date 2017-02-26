@@ -30,6 +30,10 @@ You will find the jar "example-hcl-spark-scala-graphx-bitcointransaction.jar" in
 
 # Running the example
 
+Make sure that the output directory is clean:
+
+hadoop fs -rm -R /user/cloudera/bitcoin/output
+
 Execute the following command (to execute it using a local master)
 
 spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/cloudera/bitcoin/input
