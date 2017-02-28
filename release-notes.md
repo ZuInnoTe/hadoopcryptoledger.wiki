@@ -3,7 +3,7 @@
 
 
 # Release 1.0.4
-**This release is in progress and not yet released.**
+See [issue 6](https://github.com/ZuInnoTe/hadoopcryptoledger/issues/6)
 * This is a quality assurance release
  * Added various unit tests, integration tests
  * Fixed issues reported by static analysis tools
