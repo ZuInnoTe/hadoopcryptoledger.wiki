@@ -4,11 +4,11 @@ hadoopcryptoledger is a library for processing crypto ledgers, such as the Bitco
 
 It contains the following components:
 * [[Hadoop File Format]] to enable any MapReduce/Tez/Spark application to read blocks and transactions from files containing crypto ledger data in HDFS. This format supports the original mapreduce api (mapred.\*) and the alternative mapreduce api (mapreduce.\*)
- * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/inputformat/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/inputformat/tests-latest/tests/test), [Mutation Test Results](https://zuinnote.github.io/hadoopcryptoledger/pitest/inputformat/pitest/pitest), [Security: OWASP Dependency Check](https://zuinnote.github.io/hadoopcryptoledger/dependencycheck/inputformat/dependencycheck/dependency-check-report.html) (Note: All results related to HadoopLibraries dependent on the version used by your Hadoop distribution!)
+  * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/inputformat/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/inputformat/tests-latest/tests/test), [Mutation Test Results](https://zuinnote.github.io/hadoopcryptoledger/pitest/inputformat/pitest/pitest), [Security: OWASP Dependency Check](https://zuinnote.github.io/hadoopcryptoledger/dependencycheck/inputformat/dependencycheck/dependency-check-report.html) (Note: All results related to HadoopLibraries dependent on the version used by your Hadoop distribution!)
 * [[Hive Serde]] for making blocks and transactions from files containing crypto ledger data in HDFS available as tables in Hive
- * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveserde/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveserde/tests-latest/tests/test)
+  * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveserde/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveserde/tests-latest/tests/test)
 * [[Hive UDF]] for providing CryptoLedger specific functionality to facilitate working with them in Hive
- * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveudf/tests-latest/tests/test)
+  * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveudf/tests-latest/tests/test)
 * [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
 
 Currently supported JDKs: 7 and 8.
