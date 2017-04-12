@@ -38,7 +38,7 @@ After the Spark job has completed, you find the result in /user/cloudera/bitcoin
 
 hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
 
-#More Information
+# More Information
 
 Understanding the structure of Bitcoin data:
 
