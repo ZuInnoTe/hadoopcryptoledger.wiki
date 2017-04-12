@@ -1,7 +1,7 @@
 This Hive Serde will be used to represent blocks and transactions from crypto ledgers, such as the Bitcoin Blockchain, as tables in Hive. These tables can then be joined with other tables containing other relevant information, such as stock market movements or weather patterns. The following Hive Serde is available
 
 * Bitcoin
- * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
+  * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
 
 # Build 
 Note that the [[Hadoop File Format]] and Hive Serde [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
@@ -15,11 +15,11 @@ You can build the application by changing to the directory hadoopcryptoledger/hi
 ../gradlew clean build
 
 # Deploy
-After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.3.jar
-It is assumed that you have build hadoopcryptoledger-fileformat-1.0.3.jar 
+After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.4.jar
+It is assumed that you have build hadoopcryptoledger-fileformat-1.0.4.jar 
 Alternatively you can download both from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
-You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.3.jar) and execute hive. Enter the following line every time you start hive:
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.4.jar) and execute hive. Enter the following line every time you start hive:
 ```
 add jar /tmp/hadoopcryptoledger-fileformat-1.0.4.jar 
 add jar /tmp/hadoopcryptoledger-hiveserde-1.0.4.jar 
