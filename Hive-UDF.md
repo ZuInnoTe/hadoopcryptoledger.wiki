@@ -2,8 +2,8 @@ The Hive UDF adds cryptoledger-specific functionality to facilitate working with
 
 Currently the Hive UDF has the following functionality:
 * Bitcoin
- * hclBitcoinScriptPattern: extracts information about the destination of a transaction based on txOutScript.  (1) a standard transfer to a Bitcoin address : "bitcoinaddress_ADRESS" where ADDRESS is the Bitcoin address, (2) an (obsolete) transfer to a public key: "bitcoinpupkey_PUBKEY" where PUBKEY is the public key, (3) in case of output that cannot be spent: "unspendable", (4) in case anyone can spend: "anyone", (5) in case of transaction puzzle: "puzzle_HASH256" where HASH256 is the puzzle (6) in all other cases null (different type of Bitcoin transaction) 
- * hclBitcoinTransactionHash: calculates the hash of a BitcoinTransaction and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
+  * hclBitcoinScriptPattern: extracts information about the destination of a transaction based on txOutScript.  (1) a standard transfer to a Bitcoin address : "bitcoinaddress_ADRESS" where ADDRESS is the Bitcoin address, (2) an (obsolete) transfer to a public key: "bitcoinpupkey_PUBKEY" where PUBKEY is the public key, (3) in case of output that cannot be spent: "unspendable", (4) in case anyone can spend: "anyone", (5) in case of transaction puzzle: "puzzle_HASH256" where HASH256 is the puzzle (6) in all other cases null (different type of Bitcoin transaction) 
+  * hclBitcoinTransactionHash: calculates the hash of a BitcoinTransaction and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
 
 # Build
 Note that the [[Hadoop File Format]], the [[Hive Serde]] and the Hive UDF [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
