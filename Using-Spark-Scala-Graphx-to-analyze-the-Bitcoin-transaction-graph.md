@@ -56,7 +56,7 @@ Hint: You can put the addresses (without the prefix bitcoinaddress_) in popular 
 Of course, you can integrate other data together with the blockchain data or add to the edges in the Graph the amount for each transaction.
 
 
-#More Information
+# More Information
 
 Blog: https://snippetessay.wordpress.com/2016/09/20/sparkscalagraphx-analyzing-the-bitcoin-transaction-graph/
 
