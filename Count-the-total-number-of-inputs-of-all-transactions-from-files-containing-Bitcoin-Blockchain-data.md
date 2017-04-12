@@ -36,7 +36,7 @@ After the map/reduce job has completed, you find the result in /user/cloudera/bi
 
 hadoop fs -cat /user/cloudera/bitcoin/output/part-r-00000
 
-#More Information
+# More Information
 Blog: https://snippetessay.wordpress.com/2016/04/10/analyzing-the-bitcoin-blockchain-using-the-hadoop-ecosystem-a-first-approach/
 
 Understanding the structure of Bitcoin data:
