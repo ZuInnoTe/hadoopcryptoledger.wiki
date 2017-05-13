@@ -22,7 +22,7 @@ You can build the application by changing to the directory hadoopcryptoledger/in
 
 # Configure
 The following configuration options exist:
-* "io.file.buffer.size": Size of io Buffer. Defaults to 64K. Since version 1.0.4: If the size is set to 0 then no buffer will be used but the original underlying InputStream. This was needed for the Flink data source for proper restoration of state after an error.
+* "io.file.buffer.size": Size of io Buffer. Defaults to 64K. Since version 1.0.5: If the size is set to 0 then no buffer will be used but the original underlying InputStream. This was needed for the Flink data source for proper restoration of state after an error.
 * "hadoopcryptoledger.bitcoinblockinputformat.maxblocksize": Maximum size of a Bitcoin block. Defaults (since version 1.0.1) to: 2M. If you see exceptions related to this in the log (e.g. due to changes in the Bitcoin blockchain) then increase this. 
 * "hadoopcryptoledger.bitcoinblockinputformat.filter.magic": A comma-separated list of valid magics to identify Bitcoin blocks in the blockchain data. Defaults to "F9BEB4D9" (Bitcoin main network). Other Possibilities are are (https://en.bitcoin.it/wiki/Protocol_documentation) F9BEB4D9 (Bitcoin main network), FABFB5DA (testnet) ,0B110907 (testnet3), F9BEB4FE (namecoin), FBC0B6DB (Litecoin), FCC1B7DC (Litecoin Testnet)
 * "hadoopcryptoledeger.bitcoinblockinputformat.usedirectbuffer": If true then DirectByteBuffer instead of HeapByteBuffer will be used. This option is experimental and defaults to "false".
