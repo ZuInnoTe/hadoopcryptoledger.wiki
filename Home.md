@@ -9,7 +9,8 @@ It contains the following components:
   * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveserde/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveserde/tests-latest/tests/test)
 * [[Hive UDF]] for providing CryptoLedger specific functionality to facilitate working with them in Hive
   * [Javadoc](https://zuinnote.github.io/hadoopcryptoledger/javadoc/hiveudf/javadoc-latest/javadoc/), [Unit Test Results](https://zuinnote.github.io/hadoopcryptoledger/tests/hiveudf/tests-latest/tests/test)
-* [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource API
+* [Spark Datasource](https://github.com/ZuInnoTe/spark-hadoopcryptoledger-ds) to use the HadoopCryptoLedger library via the Spark DataSource 
+* [[Flink Datasource]] to use the HadoopCryptoLedger library in [Apache Flink](https://flink.apache.org)
 
 Currently supported JDKs: 7 and 8.
 
