@@ -34,7 +34,7 @@ hadoop fs -rm -R /user/flink/bitcoin/output
 
 Execute the following command (to execute it using a local master)
 
-flink run example-hcl-spark-scala-bitcoinblock.jar --input hdfs://localhost:8020/user/flink/bitcoin/input --output hdfs://localhost:8020/user/flink/bitcoin/output
+flink run example-hcl-flink-scala-bitcoinblock.jar --input hdfs://localhost:8020/user/flink/bitcoin/input --output hdfs://localhost:8020/user/flink/bitcoin/output
 
 After the Flink job has completed, you find the result in /user/flink/bitcoin/output. You can display it using the following command:
 
