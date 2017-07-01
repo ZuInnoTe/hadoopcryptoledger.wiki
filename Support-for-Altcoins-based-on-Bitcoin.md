@@ -1,0 +1,3 @@
+Bitcoin inspired numerous Altcoins that are based on the Bitcoin technology itself. The good news is that most of the Altcoins can directly be analyzed with HadoopCryptoLedger, because the data structures are the same. 
+
+For example, by changing the MagicNumber in the Options, you can easily read Litecoin or Namecoin data (see [here](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure)).
