@@ -16,15 +16,17 @@ It contains the following components:
 Currently supported JDKs: 7 and 8.
 
 Find here some HowTo-Guides:
-* MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
-* MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
-* [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
-* [[Use Spark and Scala with Bitcoin Blockchain data]]
-* [[Using Hive to analyze Bitcoin Blockchain data]]
-* [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]]
-* [[Using Spark+Scala+Graphx to analyze the Bitcoin transaction graph]]
-* [[Use HadoopCrytoLedger library as Spark datasource]]
-* [[Analyzing the Bitcoin Blockchain with Apache Flink]]
+* Bitcoin and Altcoins
+  * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
+  * MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
+  * [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
+  * [[Use Spark and Scala with Bitcoin Blockchain data]]
+  * [[Using Hive to analyze Bitcoin Blockchain data]]
+  * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]] 
+  * [[Using Spark+Scala+Graphx to analyze the Bitcoin transaction graph]]
+  * [[Use HadoopCrytoLedger library as Spark datasource]]
+  * [[Analyzing the Bitcoin Blockchain with Apache Flink]]
+  * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
