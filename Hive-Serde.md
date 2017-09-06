@@ -21,8 +21,8 @@ Alternatively you can download both from the [release page](https://github.com/Z
 
 You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.4.jar) and execute hive. Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-fileformat-1.0.4.jar 
-add jar /tmp/hadoopcryptoledger-hiveserde-1.0.4.jar 
+add jar /tmp/hadoopcryptoledger-fileformat-1.0.5.jar 
+add jar /tmp/hadoopcryptoledger-hiveserde-1.0.5.jar 
 ```
 You can create any database in hive:
 ```
