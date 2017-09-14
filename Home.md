@@ -27,6 +27,7 @@ Find here some HowTo-Guides:
   * [[Use HadoopCrytoLedger library as Spark datasource]]
   * [[Analyzing the Bitcoin Blockchain with Apache Flink]]
   * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
+  * [[Useful Utility functions]]
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
