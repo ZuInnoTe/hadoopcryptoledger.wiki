@@ -34,3 +34,5 @@ Understanding the structure of Bitcoin data:
 Blocks: https://en.bitcoin.it/wiki/Block
 
 Transactions: https://en.bitcoin.it/wiki/Transactions
+
+Understanding Segwit information: https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki
