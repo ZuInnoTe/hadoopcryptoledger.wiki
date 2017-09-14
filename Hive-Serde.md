@@ -44,18 +44,18 @@ describe BitcoinBlockchain;
 
 Output:
 ```
-blocksize               int                     from deserializer                                                                                                                                           
-magicno                 binary                  from deserializer                                                                                                                                           
-version                 int                     from deserializer                                                                                                                                           
-time                    int                     from deserializer                                                                                                                                           
-bits                    binary                  from deserializer                                                                                                                                           
-nonce                   int                     from deserializer                                                                                                                                           
-transactioncounter      bigint                  from deserializer                                                                                                                                           
-hashprevblock           binary                  from deserializer                                                                                                                                           
-hashmerkleroot          binary                  from deserializer                                                                                                                                           
-transactions            array<struct<version:int,marker:tinyint,flag:tinyint,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:bigint,txinscriptlen
-gth:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,listofscriptwitness:array<struct<witnessscriptlength:binary,witnessscript:
-binary>>,locktime:int>> from deserializer                                                                                                                                                                   
+blocksize               int                     from deserializer                                                                                                                       
+magicno                 binary                  from deserializer                                                                                                                       
+version                 int                     from deserializer                                                                                                                       
+time                    int                     from deserializer                                                                                                                       
+bits                    binary                  from deserializer                                                                                                                       
+nonce                   int                     from deserializer                                                                                                                       
+transactioncounter      bigint                  from deserializer                                                                                                                       
+hashprevblock           binary                  from deserializer                                                                                                                       
+hashmerkleroot          binary                  from deserializer                                                                                                                       
+transactions            array<struct<version:int,marker:tinyint,flag:tinyint,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:
+bigint,txinscriptlength:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,listofscriptwitnessitem:array<stru
+ct<stackitemcounter:binary,scriptwitnesslist:array<struct<witnessscriptlength:binary,witnessscript:binary>>>>,locktime:int>>    from deserializer                                                                                                                                                                                                         
 ```
 
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
