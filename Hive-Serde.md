@@ -24,7 +24,7 @@ You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserd
 add jar /tmp/hadoopcryptoledger-fileformat-1.0.7.jar 
 add jar /tmp/hadoopcryptoledger-hiveserde-1.0.7.jar 
 ```
-You can create any database in hive:
+You can create any database in Hive:
 ```
 create database blockchains;
 ```
