@@ -3,7 +3,8 @@ The Hive UDF adds cryptoledger-specific functionality to facilitate working with
 Currently the Hive UDF has the following functionality:
 * Bitcoin
   * hclBitcoinScriptPattern: extracts information about the destination of a transaction based on txOutScript.  (1) a transfer for pay-to-witness-public-key-hash: P2WPKH_address (2)  for pay-to-witness-public-key-hash pay-to-witness-public-key-hash (P2WPKH) nested in BIP16 P2SH: P2WPKHP2SH_address (3) a transaction for 1-of-2 multi-signature version 0 pay-to-witness-script-hash (P2WSH): P2WSH_address (4) a standard transfer to a Bitcoin address : "bitcoinaddress_ADRESS" where ADDRESS is the Bitcoin address, (5) an (obsolete) transfer to a public key: "bitcoinpupkey_PUBKEY" where PUBKEY is the public key, (6) in case of output that cannot be spent: "unspendable", (7) in case anyone can spend: "anyone", (8) in case of transaction puzzle: "puzzle_HASH256" where HASH256 is the puzzle (9) in all other cases null (different type of Bitcoin transaction)
-  * hclBitcoinTransactionHash: calculates the hash of a BitcoinTransaction and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
+  * hclBitcoinTransactionHash: calculates the hash of a BitcoinTransaction (txid) and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
+  * hclBitcoinTransactionHashSegwit: calculates the hash of a BitcoinTransaction including Segwit information (wtxid) and returns it as byte array. This can be used to link the input of a transaction with the output of the originating transaction to build a transaction graph.
 
 # Build
 Note that the [[Hadoop File Format]], the [[Hive Serde]] and the Hive UDF [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
@@ -17,11 +18,11 @@ You can build the application by changing to the directory hadoopcryptoledger/hi
 # Deploy
 Before you can deploy the Hive UDF you need to deploy the [[Hive Serde]].
 
-After the build you will find the UDF in ./build/libs/hadoopcryptoledger-hiveudf-1.0.6.jar  Alternatively you can download it from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases). 
+After the build you will find the UDF in ./build/libs/hadoopcryptoledger-hiveudf-1.0.7.jar  Alternatively you can download it from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases). 
 
-You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-1.0.6.jar) and execute hive. Enter the following line every time you start hive:
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-1.0.7.jar) and execute hive. Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-hiveudf-1.0.6.jar 
+add jar /tmp/hadoopcryptoledger-hiveudf-1.0.7.jar 
 ```
 
 Furthermore, you need to add the UDF in Hive either as 
