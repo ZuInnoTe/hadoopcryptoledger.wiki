@@ -19,18 +19,18 @@ Find here some HowTo-Guides:
 * Bitcoin and Altcoins
   * MapReduce: [[Count the number of transactions from files containing Bitcoin Blockchain data]]
   * MapReduce: [[Count the total number of inputs of all transactions from files containing Bitcoin Blockchain data]]
-  * [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
-  * [[Use Spark and Scala with Bitcoin Blockchain data]]
-  * [[Using Hive to analyze Bitcoin Blockchain data]]
-  * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]] 
-  * [[Using Spark+Scala+Graphx to analyze the Bitcoin transaction graph]]
-  * [[Use HadoopCrytoLedger library as Spark datasource]]
-  * [[Analyzing the Bitcoin Blockchain with Apache Flink]]
+  * Spark: [[Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]]
+  * Spark: [[Use Spark and Scala with Bitcoin Blockchain data]]
+  * Hive: [[Using Hive to analyze Bitcoin Blockchain data]]
+  * Hive: [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]] 
+  * Spark: [[Using Spark+Scala+Graphx to analyze the Bitcoin transaction graph]]
+  * Spark: [[Use HadoopCrytoLedger library as Spark datasource]]
+  * Flink: [[Analyzing the Bitcoin Blockchain with Apache Flink]]
+  * Spark: [[Analyse Litecoin data using Apache Spark]]
+  * Spark: [[Analyse Namecoin data using Apache Spark]]
+  * Hive: [[Use Hive to analyse Namecoin data]]
   * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
   * [[Useful Utility functions]]
-  * [[Analyse Litecoin data using Apache Spark]]
-  * [[Analyse Namecoin data using Apache Spark]]
-  * [[Use Hive to analyse Namecoin data]]
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
