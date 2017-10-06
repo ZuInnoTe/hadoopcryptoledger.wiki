@@ -20,7 +20,7 @@ Instructions to deploy the [[Hive Serde]] for the Bitcoin Blockchain.
 
 These are some examples. We assumed that you deployed the Hive Serde and created in the database 'blockchains' the table 'BitcoinBlockChain':
 ```
-CREATE table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapreduce.lib.output.NullOutputFormat' LOCATION '/user/hive/bitcoin/input';
+CREATE external table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapreduce.lib.output.NullOutputFormat' LOCATION '/user/hive/bitcoin/input';
 ```
 
 The following example counts the number of blocks:
