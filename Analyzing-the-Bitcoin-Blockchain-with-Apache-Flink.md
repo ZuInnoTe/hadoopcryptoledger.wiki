@@ -38,7 +38,7 @@ flink run example-hcl-flink-scala-bitcoinblock.jar --input hdfs://localhost:8020
 
 After the Flink job has completed, you find the result in /user/flink/bitcoin/output. You can display it using the following command:
 
-hadoop fs -text /user/cloudera/bitcoin/output
+hadoop fs -text /user/flink/bitcoin/output
 
 # More Information
 
