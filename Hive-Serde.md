@@ -44,19 +44,26 @@ describe BitcoinBlockchain;
 
 Output:
 ```
-blocksize               int                     from deserializer                                                                                                                       
-magicno                 binary                  from deserializer                                                                                                                       
-version                 int                     from deserializer                                                                                                                       
-time                    int                     from deserializer                                                                                                                       
-bits                    binary                  from deserializer                                                                                                                       
-nonce                   int                     from deserializer                                                                                                                       
-transactioncounter      bigint                  from deserializer                                                                                                                       
-hashprevblock           binary                  from deserializer                                                                                                                       
-hashmerkleroot          binary                  from deserializer                                                                                                                       
-transactions            array<struct<version:int,marker:tinyint,flag:tinyint,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:
-bigint,txinscriptlength:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,listofscriptwitnessitem:array<stru
-ct<stackitemcounter:binary,scriptwitnesslist:array<struct<witnessscriptlength:binary,witnessscript:binary>>>>,locktime:int>>    from deserializer                                                                                                                                                                                                         
+blocksize               int                     from deserializer                                                                                                                                           
+magicno                 binary                  from deserializer                                                                                                                                           
+version                 int                     from deserializer                                                                                                                                           
+time                    int                     from deserializer                                                                                                                                           
+bits                    binary                  from deserializer                                                                                                                                           
+nonce                   int                     from deserializer                                                                                                                                           
+transactioncounter      bigint                  from deserializer                                                                                                                                           
+hashprevblock           binary                  from deserializer                                                                                                                                           
+hashmerkleroot          binary                  from deserializer                                                                                                                                           
+transactions            array<struct<version:int,marker:tinyint,flag:tinyint,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previoustxoutindex:bigint,txinscriptlen
+gth:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,listofscriptwitnessitem:array<struct<stackitemcounter:binary,scriptwitness
+list:array<struct<witnessscriptlength:binary,witnessscript:binary>>>>,locktime:int>>    from deserializer                                                                                                   
+auxpow                  struct<version:int,coinbasetransaction:struct<version:int,marker:tinyint,flag:tinyint,incounter:binary,outcounter:binary,listofinputs:array<struct<prevtransactionhash:binary,previo
+ustxoutindex:bigint,txinscriptlength:binary,txinscript:binary,seqno:bigint>>,listofoutputs:array<struct<value:bigint,txoutscriptlength:binary,txoutscript:binary>>,listofscriptwitnessitem:array<struct<stac
+kitemcounter:binary,scriptwitnesslist:array<struct<witnessscriptlength:binary,witnessscript:binary>>>>,locktime:int>,parentblockheaderhash:binary,coinbasebranch:struct<numberoflinks:binary,links:array<bin
+ary>,branchsidebitmask:binary>,auxblockchainbranch:struct<numberoflinks:binary,links:array<binary>,branchsidebitmask:binary>,parentblockheader:struct<version:int,previousblockhash:binary,merkleroot:binary
+,time:int,bits:binary,nonce:int>>       from deserializer                                                                                                                                                                                                                                                                                                                                                       
 ```
+
+Note the structure has also AuxPow information, but it is only available in case you configured the AuxPOW information. AuxPOW information can be generally be ignored for the Bitcoin blockchain, but it is relevant for Altcoins, such as Namecoin, that use the merge mining feature to enable miners to mine for Bitcoins and Altcoins in parallel.
 
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
 
