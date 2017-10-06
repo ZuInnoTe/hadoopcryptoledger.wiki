@@ -15,14 +15,14 @@ You can build the application by changing to the directory hadoopcryptoledger/hi
 ../gradlew clean build
 
 # Deploy
-After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.7.jar
-It is assumed that you have build hadoopcryptoledger-fileformat-1.0.7.jar 
+After the build you will find the Serde in ./build/libs/hadoopcryptoledger-hiveserde-1.0.8.jar
+It is assumed that you have build hadoopcryptoledger-fileformat-1.0.8.jar 
 Alternatively you can download both from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
 
-You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.7.jar) and execute hive. Enter the following line every time you start hive:
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserde-1.0.8.jar) and execute hive. Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-fileformat-1.0.7.jar 
-add jar /tmp/hadoopcryptoledger-hiveserde-1.0.7.jar 
+add jar /tmp/hadoopcryptoledger-fileformat-1.0.8.jar 
+add jar /tmp/hadoopcryptoledger-hiveserde-1.0.8.jar 
 ```
 You can create any database in Hive:
 ```
@@ -35,7 +35,7 @@ use blockchains;
 ```
 
 ```
-Create table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/path/to/bitcoin/blockchain/files';
+Create table BitcoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/path/to/bitcoin/blockchain/files' TBLPROPERTIES("hadoopcryptoledger.bitcoinblockinputformat.filter.magic"="F9BEB4D9");
 ```
 
 The table has the following structure:
