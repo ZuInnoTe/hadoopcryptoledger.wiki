@@ -28,6 +28,9 @@ Find here some HowTo-Guides:
   * [[Analyzing the Bitcoin Blockchain with Apache Flink]]
   * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
   * [[Useful Utility functions]]
+  * [[Analyse Litecoin data using Apache Spark]]
+  * [[Analyse Namecoin data using Apache Spark]]
+  * [[Use Hive to analyse Namecoin data]]
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
