@@ -1,13 +1,13 @@
-This is a Spark application written in Scala (find [[here|Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]] the Java version) demonstrating some of the capabilities of the hadoopcryptoledger library. It takes as input a set of files on HDFS containing Bitcoin Blockchain data. As output it returns the total number of inputs of transactions found in the blockchain data. It has successfully been tested with the Cloudera Quickstart VM 5.5, but other Hadoop distributions should work equally well. Spark 1.5 was used for testing.
+This is a Spark application written in Scala (find [[here|Use Spark to count the number of transactions from files containing Bitcoin Blockchain data]] the Java version) demonstrating some of the capabilities of the hadoopcryptoledger library. It takes as input a set of files on HDFS containing Bitcoin Blockchain data. As output it returns the total number of inputs of transactions found in the blockchain data. It has successfully been tested with the Cloudera Quickstart VM 5.5 and HDP Sandbox 2.5, but other Hadoop distributions should work equally well. Spark 1.5 was used for testing.
 
 # Getting blockchain data
 You need to download and verify blockchain data using a tool. [Bitcoin Core](https://bitcoin.org/en/download) (use the most recent version!) has been used for this project. Once you have installed it then simply start it and let it download the whole blockchain (can take several hours). You need at least 70-100 GB free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .bitcoin/blocks/*.dat all the bitcoin data.
 
 You can put it on your HDFS cluster by executing the following commands:
 
-hadoop fs -mkdir -p /user/cloudera/bitcoin/input
+hadoop fs -mkdir -p /user/spark/bitcoin/input
 
-hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/cloudera/bitcoin/input
+hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/spark/bitcoin/input
 
 After it has been copied you are ready to use the example.
 
@@ -28,15 +28,15 @@ You will find the jar "example-hcl-spark-scala-bitcoinblock.jar" in ./target/sca
 
 Make sure that the output directory is clean:
 
-hadoop fs -rm -R /user/cloudera/bitcoin/output
+hadoop fs -rm -R /user/spark/bitcoin/output
 
 Execute the following command (to execute it using a local master)
 
-spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinBlockCounter --master local[8] ./target/scala-2.10/example-hcl-spark-scala-bitcoinblock.jar /user/cloudera/bitcoin/input /user/cloudera/bitcoin/output
+spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinBlockCounter --master local[8] ./target/scala-2.10/example-hcl-spark-scala-bitcoinblock.jar /user/spark/bitcoin/input /user/spark/bitcoin/output
 
 After the Spark job has completed, you find the result in /user/cloudera/bitcoin/output. You can display it using the following command:
 
-hadoop fs -cat /user/cloudera/bitcoin/output/part-00000
+hadoop fs -cat /user/spark/bitcoin/output/part-00000
 
 
 # More Information
