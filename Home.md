@@ -34,10 +34,6 @@ Find here some HowTo-Guides:
 * Recommended practice: ELT HIVE process for analyzing blockchain data
 
 
-
-Potential future components:
-* A flume source to retrieve, validate and store a full cryptoledger, such as the Bitcoin blockchain, in HDFS
-
 Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
 
