@@ -83,6 +83,8 @@ https://github.com/ZuInnoTe/hadoopcryptoledger/blob/master/examples/hive-namecoi
 
 # More Information
 
+Blog about Namecoin analytics: https://snippetessay.wordpress.com/2017/10/10/big-data-analytics-on-bitcoins-first-altcoin-namecoin/
+
 Understanding the structure of Bitcoin data:
 
 Blocks: https://en.bitcoin.it/wiki/Block
