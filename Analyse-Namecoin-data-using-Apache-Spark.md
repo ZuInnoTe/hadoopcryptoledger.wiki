@@ -45,6 +45,8 @@ hadoop fs -cat /user/spark/namecoin/output/part-00000
 
 # More Information
 
+Blog about Namecoin analytics: https://snippetessay.wordpress.com/2017/10/10/big-data-analytics-on-bitcoins-first-altcoin-namecoin/
+
 Understanding the structure of Bitcoin data (Litecoin is very similar):
 
 Blocks: https://en.bitcoin.it/wiki/Block
