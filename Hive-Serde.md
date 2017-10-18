@@ -63,7 +63,7 @@ ary>,branchsidebitmask:binary>,auxblockchainbranch:struct<numberoflinks:binary,l
 ,time:int,bits:binary,nonce:int>>       from deserializer                                                                                                                                                                                                                                                                                                                                                       
 ```
 
-Note the structure has also AuxPow information, but it is only available in case you configured the AuxPOW information. AuxPOW information can be generally be ignored for the Bitcoin blockchain, but it is relevant for Altcoins, such as Namecoin, that use the merge mining feature to enable miners to mine for Bitcoins and Altcoins in parallel.
+Note the structure has also AuxPow information, but it is only available in case you read the AuxPOW information, which may be mandatory for certain Altcoins to be processed correctly. AuxPOW information can be generally be ignored for the Bitcoin blockchain, but it is relevant for Altcoins, such as Namecoin, that use the merge mining feature to enable miners to mine for Bitcoins and Altcoins in parallel.
 
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
 
