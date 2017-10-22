@@ -31,8 +31,8 @@ Find here some HowTo-Guides:
   * Hive: [[Use Hive to analyse Namecoin data]]
   * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
   * [[Useful Utility functions]]
-* Recommended practice: ELT HIVE process for analyzing blockchain data
-
+* Recommended practice: ELT HIVE process for analyzing blockchain
+* [[Fetching Blockchain data]] - fetch blockchain data for analysis: Bitcoin, NameCoin, Litecoin etc.
 
 Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
