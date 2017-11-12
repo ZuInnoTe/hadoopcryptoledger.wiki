@@ -29,7 +29,7 @@ After the build you will find the UDF in ./build/libs/hadoopcryptoledger-hiveudf
 
 You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-1.1.0.jar) and execute hive. 
 
-Note that you need for the EthereumUDFs (and only for them) the BouncyCastle library (download [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22bcprov-ext-jdk15on%22)):
+Note that you need for the EthereumUDFs (and only for them) the BouncyCastle library (download [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22bcprov-ext-jdk15on%22)). Enter the following line every time you start Hive in this case:
 ```
 add jar /tmp/bcprov-ext-jdk15on-1.58.jar
 ```
