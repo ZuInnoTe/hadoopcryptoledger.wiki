@@ -24,7 +24,7 @@ hadoop fs -rm -R /user/ethereum/output
 
 Execute the following command
 
-hadoop jar ./build/libs/example-hcl-mr-ethereumblock-0.1.0.jar org.zuinnote.hadoop.ethereum.example.driver.BitcoinBlockCounterDriver /user/ethereum/input /user/ethereum/output
+hadoop jar ./build/libs/example-hcl-mr-ethereumblock-0.1.0.jar org.zuinnote.hadoop.ethereum.example.driver.EthereumBlockCounterDriver /user/ethereum/input /user/ethereum/output
 
 After the map/reduce job has completed, you find the result in /user/ethereum/output. You can display it using the following command:
 
