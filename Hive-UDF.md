@@ -8,6 +8,10 @@ Currently the Hive UDF has the following functionality:
 * Namecoin
   * hclNamecoinExtractField: extracts further information from a firstUpdate or update Namecoin operation (e.g. domain name or domain information). Returns an Array of Size 2, where the first item is the domain name and the second item are the domain information. As an input you use the output script of a transaction.
   * hclNamecoinGetNameOperation:  extracts the type of Namecoin operation (e.g. OP_NAME_NEW, OP_NAME_FIRSTUPDATE, OP_NAME_UPDATE or unknown)
+* Ethereum
+   * hclEthereumGetTransactionHash: to get the transaction hash of an EthereumTransaction
+   * hclEthereumGetSendAddress]: to get the sendaddress (from) for an EthereumTransaction
+   * hclEthereumCalculateChainId]to calculate the chainid of an EthereumTransaction
 
 # Build
 Note that the [[Hadoop File Format]], the [[Hive Serde]] and the Hive UDF [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
@@ -28,9 +32,16 @@ You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-
 add jar /tmp/hadoopcryptoledger-hiveudf-1.1.0.jar 
 ```
 
+Note that you need for the EthereumUDFs the BouncyCastle library (download [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22bcprov-ext-jdk15on%22)):
+```
+add jar /tmp/bcprov-ext-jdk15on-1.58.jar
+```
+
 Furthermore, you need to add the UDF in Hive either as 
 * temporary functions - will be only available in the session (see SQL command here: https://github.com/ZuInnoTe/hadoopcryptoledger/blob/master/hiveudf/src/main/resources/deploy-udf-temporary.sql)
 * permanent functions - will always be available (see SQL command here: https://github.com/ZuInnoTe/hadoopcryptoledger/blob/master/hiveudf/src/main/resources/deploy-udf-permanent.sql)
 
 # Use 
 * [[Use the HadoopCryptoLedger UDF to ease processing of Bitcoin specific data in Hive]]
+* [[Use Hive to analyse Namecoin data]]
+* [[Using Hive to analyze Ethereum Blockchain data]]
