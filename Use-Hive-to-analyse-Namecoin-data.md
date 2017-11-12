@@ -4,13 +4,7 @@ Namecoin describes itself as a distributed blockchain based domain name and iden
 Namecoin data has the same data structures as Bitcoin data, but has 1) special output scripts for name operations and 2) by using [merged mining/AuxPOW](https://en.bitcoin.it/wiki/Merged_mining_specification) as an incentive for Bitcoin miners to mine as well Namecoins. Both introduces additional data structures. The first one is addressed by additional methods (cf. [[Useful Utility functions]]) and the second one by supporting reading of AuxPOW information, which needs to be activated that you can properly process Namecoin blockchain data (see [here](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure)). Finally, you need to configure the Namecoin network magic instead of the Bitcoin one (cf. [[Support for Altcoins based on Bitcoin]])
 
 # Getting blockchain data
-You need to download and verify blockchain data using a tool. [Namecoin](https://namecoin.org/) (use the most recent version!) has been used for this project. Once you have installed it then simply start it and let it download the whole blockchain (can take several hours). You need a few GB of free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .namecoin/blocks/blk*.dat all the bitcoin data.
-
-You can put it on your HDFS cluster by executing the following commands:
-
-hadoop fs -mkdir -p /user/hive/namecoin/input
-
-hadoop fs -put ~./.namecoin/blocks/blk*.dat /user/hive/namecoin/input
+See here how to fetch [[Namecoin blockchain data|Fetching Namecoin Core Blockchain data]].
 
 After it has been copied you are ready to use the example.
 
@@ -22,7 +16,7 @@ Instructions to deploy the [[Hive Serde]] for the Bitcoin Blockchain.
 
 These are some examples. We assumed that you deployed the Hive Serde and created in the database 'blockchains' the table 'NamecoinBlockChain':
 ```
-create external table NamecoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/user/hive/input/namecoin' TBLPROPERTIES("hadoopcryptoledger.bitcoinblockinputformat.filter.magic"="F9BEB4FE","hadoopcryptoledger.bitcoinblockinputformat.readauxpow"="true");
+create external table NamecoinBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.bitcoin.hive.serde.BitcoinBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.BitcoinBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/user/input/namecoin' TBLPROPERTIES("hadoopcryptoledger.bitcoinblockinputformat.filter.magic"="F9BEB4FE","hadoopcryptoledger.bitcoinblockinputformat.readauxpow"="true");
 ```
 
 Note that we need to explicitly activate the readauxpow option and define the Namecoin network magic.
