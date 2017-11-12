@@ -4,8 +4,8 @@ Note do NOT copy the rev*.data data from this folder. It is not relevant for ana
 
 You can put it on your HDFS cluster by executing the following commands:
 
-hadoop fs -mkdir -p /user/flink/bitcoin/input
+hadoop fs -mkdir -p /user/bitcoin/input
 
-hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/flink/bitcoin/input
+hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/bitcoin/input
 
 After it has been copied you are ready to analyze it.
