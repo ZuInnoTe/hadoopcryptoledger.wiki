@@ -2,6 +2,8 @@ This Hive Serde will be used to represent blocks and transactions from crypto le
 
 * Bitcoin
   * BitcoinBlockSerde: Represents information about BitcoinBlock(s) containing transactions transparently as a table in Hive
+* Ethereum
+  * EthereumBlockSerde: Represents information about EthereumBlock(s) containing transactions transparently as a table in Hive
 
 # Build 
 Note that the [[Hadoop File Format]] and Hive Serde [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
@@ -24,6 +26,7 @@ You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserd
 add jar /tmp/hadoopcryptoledger-fileformat-1.0.8.jar 
 add jar /tmp/hadoopcryptoledger-hiveserde-1.0.8.jar 
 ```
+# Use with Bitcoin and Altcoin 
 You can create any database in Hive:
 ```
 create database blockchains;
@@ -67,8 +70,32 @@ Note the structure has also AuxPow information, but it is only available in case
 
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
 
+# Use with Ethereum and Altcoin 
+You can create any database in Hive:
+```
+create database blockchains;
+```
+You can then create a table containing Ethereum Blockchain data as follows:
+
+```
+use blockchains;
+```
+
+```
+CREATE EXTERNAL TABLE EthereumBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.ethereum.hive.serde.EthereumBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.EthereumBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/path/to/ethereum/blockchain/files' TBLPROPERTIES("hadoopcryptoledger.ethereumblockinputformat.useDirectBuffer"="false");
+```
+
+The table has the following structure:
+
+describe BitcoinBlockchain;
+
+Output:
+```
+tbd                                                                                                                                                                                                                                                                                                                                                    
+```
+
 # Use
-* [[Using Hive to analyze Bitcoin Blockchain data]]
+* See [main wiki page](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki)
 
 
     
@@ -80,3 +107,5 @@ Understanding the structure of Bitcoin data:
 Blocks: https://en.bitcoin.it/wiki/Block
 
 Transactions: https://en.bitcoin.it/wiki/Transactions
+
+Understanding the structure of Ethereum data: http://yellowpaper.io/
