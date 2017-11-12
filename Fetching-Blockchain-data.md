@@ -6,3 +6,4 @@ Note: Virtually all Altcoins based on Bitcoin are supported, but we describe her
   * [[Namecoin|Fetching Namecoin Blockchain data]]
   * [[Litecoin|Fetching Litecoin Blockchain data]]
 * Ethereum
+  * [[Ethereum Core|Fetching Ethereum Core Blockchain data]]
