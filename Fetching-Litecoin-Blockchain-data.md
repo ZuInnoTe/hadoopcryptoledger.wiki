@@ -4,8 +4,8 @@ Note do NOT copy the rev*.data data from this folder. It is not relevant for ana
 
 You can put it on your HDFS cluster by executing the following commands:
 
-hadoop fs -mkdir -p /user/spark/litecoin/input
+hadoop fs -mkdir -p /user/litecoin/input
 
-hadoop fs -put ~./litecoin/blocks/blk*.dat /user/spark/litecoin/input
+hadoop fs -put ~./litecoin/blocks/blk*.dat /user/litecoin/input
 
 After it has been copied you are ready to use the example.
