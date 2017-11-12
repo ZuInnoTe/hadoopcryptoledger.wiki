@@ -31,8 +31,14 @@ Find here some HowTo-Guides:
   * Hive: [[Use Hive to analyse Namecoin data]]
   * [[Support for Altcoins based on Bitcoin]] (e.g. Litecoin, Namecoin)
   * [[Useful Utility functions]]
-* Recommended practice: ELT HIVE process for analyzing blockchain
+* Ethereum and Altcoins
+  * MapReduce: [[Count the number of transactions from files containing Ethereum Blockchain data]]
+  * Hive: [[Using Hive to analyze Ethereum Blockchain data]]
+  * Flink: [[Analyzing the Ethereum Blockchain with Apache Flink]]
+  * Spark: [[Use Spark to count the number of transactions from files containing Ethereum Blockchain data]]
+  * Spark: [[Use HadoopCrytoLedger library as Spark datasource to read Ethereum data]]
 * [[Fetching Blockchain data]] - fetch blockchain data for analysis: Bitcoin, NameCoin, Litecoin etc.
+* Recommended practice: ELT HIVE process for analyzing blockchain
 
 Find here the status from the continuous integration (CI) platform:
 * https://travis-ci.org/ZuInnoTe/hadoopcryptoledger
