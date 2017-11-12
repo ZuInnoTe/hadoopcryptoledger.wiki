@@ -10,8 +10,8 @@ Currently the Hive UDF has the following functionality:
   * hclNamecoinGetNameOperation:  extracts the type of Namecoin operation (e.g. OP_NAME_NEW, OP_NAME_FIRSTUPDATE, OP_NAME_UPDATE or unknown)
 * Ethereum
    * hclEthereumGetTransactionHash: to get the transaction hash of an EthereumTransaction
-   * hclEthereumGetSendAddress]: to get the sendaddress (from) for an EthereumTransaction
-   * hclEthereumCalculateChainId]to calculate the chainid of an EthereumTransaction
+   * hclEthereumGetSendAddress: to get the sendaddress (from) for an EthereumTransaction
+   * hclEthereumCalculateChainId: to calculate the chainid of an EthereumTransaction
 
 # Build
 Note that the [[Hadoop File Format]], the [[Hive Serde]] and the Hive UDF [are available on Maven Central](http://search.maven.org/#search%7Cga%7C1%7Chadoopcryptoledger) and you do not need to build and publish it to a local Maven anymore to use it. Furthermore, they are available from the [releases page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases).
