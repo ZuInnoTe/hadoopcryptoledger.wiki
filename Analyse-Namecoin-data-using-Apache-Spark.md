@@ -4,13 +4,7 @@ Namecoin describes itself as a distributed blockchain based domain name and iden
 Namecoin data has the same data structures as Bitcoin data, but has 1) special output scripts for name operations and 2) by using [merged mining/AuxPOW](https://en.bitcoin.it/wiki/Merged_mining_specification) as an incentive for Bitcoin miners to mine as well Namecoins. Both introduces additional data structures. The first one is addressed by additional methods (cf. [[Useful Utility functions]]) and the second one by supporting reading of AuxPOW information, which needs to be activated that you can properly process Namecoin blockchain data (see [here](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure)). Finally, you need to configure the Namecoin network magic instead of the Bitcoin one (cf. [[Support for Altcoins based on Bitcoin]])
 
 # Getting blockchain data
-You need to download and verify blockchain data using a tool. [Namecoin](https://namecoin.org/) (use the most recent version!) has been used for this project. Once you have installed it then simply start it and let it download the whole blockchain (can take several hours). You need a few GB of free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .namecoin/blocks/blk*.dat all the bitcoin data.
-
-You can put it on your HDFS cluster by executing the following commands:
-
-hadoop fs -mkdir -p /user/spark/namecoin/input
-
-hadoop fs -put ~./.namecoin/blocks/blk*.dat /user/spark/namecoin/input
+See here how to fetch [[Namecoin blockchain data|Fetching Namecoin Blockchain data]].
 
 After it has been copied you are ready to use the example.
 
@@ -32,15 +26,15 @@ You will find the jar "example-hcl-spark-scala-namecoinblock.jar" in ./target/sc
 
 Make sure that the output directory is clean:
 
-hadoop fs -rm -R /user/spark/namecoin/output
+hadoop fs -rm -R /user/namecoin/output
 
 Execute the following command (to execute it using a local master)
 
-spark-submit --class org.zuinnote.spark.namecoin.example.SparkScalaNamecoinBlockCounter --master local[8] ./target/scala-2.10/example-hcl-spark-scala-namecoinblock.jar /user/spark/namecoin/input /user/spark/namecoin/output
+spark-submit --class org.zuinnote.spark.namecoin.example.SparkScalaNamecoinBlockCounter --master local[8] ./target/scala-2.10/example-hcl-spark-scala-namecoinblock.jar /user/namecoin/input /user/namecoin/output
 
-After the Spark job has completed, you find the result in /user/spark/namecoin/output. You can display it using the following command:
+After the Spark job has completed, you find the result in /user/namecoin/output. You can display it using the following command:
 
-hadoop fs -cat /user/spark/namecoin/output/part-00000
+hadoop fs -cat /user/namecoin/output/part-00000
 
 
 # More Information
