@@ -97,6 +97,7 @@ ethereumtransactions    array<struct<nonce:binary,value:bigint,receiveaddress:bi
 uncleheaders            array<struct<parenthash:binary,unclehash:binary,coinbase:binary,stateroot:binary,txtrieroot:binary,receipttrieroot:binary,logsbloom:binary,difficulty:binary,timestamp:bigint,number
 :bigint,gaslimit:bigint,gasused:bigint,mixhash:binary,extradata:binary,nonce:binary>>   from deserializer                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 ```
+Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-ethereum
 
 # Use
 * See [main wiki page](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki)
