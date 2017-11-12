@@ -82,16 +82,20 @@ use blockchains;
 ```
 
 ```
-CREATE EXTERNAL TABLE EthereumBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.ethereum.hive.serde.EthereumBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.bitcoin.format.mapred.EthereumBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/path/to/ethereum/blockchain/files' TBLPROPERTIES("hadoopcryptoledger.ethereumblockinputformat.useDirectBuffer"="false");
+CREATE EXTERNAL TABLE EthereumBlockchain ROW FORMAT SERDE 'org.zuinnote.hadoop.ethereum.hive.serde.EthereumBlockSerde' STORED AS INPUTFORMAT 'org.zuinnote.hadoop.ethereum.format.mapred.EthereumBlockFileInputFormat' OUTPUTFORMAT 'org.apache.hadoop.mapred.lib.NullOutputFormat' LOCATION '/path/to/ethereum/blockchain/files' TBLPROPERTIES("hadoopcryptoledger.ethereumblockinputformat.useDirectBuffer"="false");
 ```
 
 The table has the following structure:
 
-describe BitcoinBlockchain;
+describe EthereumBlockchain;
 
 Output:
 ```
-tbd                                                                                                                                                                                                                                                                                                                                                    
+ethereumblockheader     struct<parenthash:binary,unclehash:binary,coinbase:binary,stateroot:binary,txtrieroot:binary,receipttrieroot:binary,logsbloom:binary,difficulty:binary,timestamp:bigint,number:bigin
+t,gaslimit:bigint,gasused:bigint,mixhash:binary,extradata:binary,nonce:binary>  from deserializer                                                                                                           
+ethereumtransactions    array<struct<nonce:binary,value:bigint,receiveaddress:binary,gasprice:bigint,gaslimit:bigint,data:binary,sig_v:binary,sig_r:binary,sig_s:binary>>       from deserializer           
+uncleheaders            array<struct<parenthash:binary,unclehash:binary,coinbase:binary,stateroot:binary,txtrieroot:binary,receipttrieroot:binary,logsbloom:binary,difficulty:binary,timestamp:bigint,number
+:bigint,gaslimit:bigint,gasused:bigint,mixhash:binary,extradata:binary,nonce:binary>>   from deserializer                                                                                                                                                                                                                                                                                                                                                                                                                                                     
 ```
 
 # Use
