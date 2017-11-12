@@ -5,13 +5,7 @@ It returns as a result from the graph the top 5 Bitcoin addresses in terms of nu
 It has successfully been tested with the Cloudera Quickstart VM 5.5 and HDP Sandbox 2.5, but other Hadoop distributions should work equally well. Spark 1.5 was used for testing.
 
 # Getting blockchain data
-You need to download and verify blockchain data using a tool. [Bitcoin Core](https://bitcoin.org/en/download) (use the most recent version!) has been used for this project. Once you have installed it, simply start it and let it download the whole blockchain (can take several hours). You need at least 130 GB free space (depending on the size of the blockchain more). Once you have downloaded the blockchain, you will find in your user directory in the subdirectory .bitcoin/blocks/*.dat all the Bitcoin data.
-
-You can put it on your HDFS cluster by executing the following commands:
-
-hadoop fs -mkdir -p /user/spark/bitcoin/input
-
-hadoop fs -put ~./.bitcoin/blocks/blk*.dat /user/spark/bitcoin/input
+See here how to fetch [[Bitcoin blockchain data|Fetching Bitcoin Core Blockchain data]].
 
 After it has been copied you are ready to use the example.
 
@@ -32,15 +26,15 @@ You will find the jar "example-hcl-spark-scala-graphx-bitcointransaction.jar" in
 
 Make sure that the output directory is clean:
 
-hadoop fs -rm -R /user/spark/bitcoin/output
+hadoop fs -rm -R /user/bitcoin/output
 
 Execute the following command (to execute it using a local master)
 
-spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/spark/bitcoin/input /user/spark/bitcoin/output
+spark-submit --class org.zuinnote.spark.bitcoin.example.SparkScalaBitcoinTransactionGraph --master local[8] ./target/scala-2.10/example-hcl-spark-scala-graphx-bitcointransaction.jar /user/bitcoin/input /user/bitcoin/output
 
 After the Spark job has completed, you find the result in /user/spark/bitcoin/output. You can display it using the following command:
 
-hadoop fs -cat /user/spark/bitcoin/output/part-00000
+hadoop fs -cat /user/bitcoin/output/part-00000
 
 An example for such an output can be found here (vertexId,(receiving Bitcoin address, number of inputs)):
 ```
