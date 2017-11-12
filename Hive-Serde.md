@@ -108,4 +108,6 @@ Blocks: https://en.bitcoin.it/wiki/Block
 
 Transactions: https://en.bitcoin.it/wiki/Transactions
 
-Understanding the structure of Ethereum data: http://yellowpaper.io/
+Understanding the structure of Ethereum data: 
+
+Ethereum Yellow Paper http://yellowpaper.io/
