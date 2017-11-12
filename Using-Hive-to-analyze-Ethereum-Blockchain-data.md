@@ -40,6 +40,7 @@ Example output:
 ```
 39424BD28A2223DA3E14BF793CF7F8208EE9980A
 ```                                                                                                                                                                                                  
+You can search for this hash in Ethereum block explorers, such as https://etherscan.io/
 
 This example calculates the transaction hash of an Ethereum transaction
 ```
