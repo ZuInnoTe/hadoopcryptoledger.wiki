@@ -36,7 +36,7 @@ Find here some HowTo-Guides:
   * Flink: [[Analyzing the Ethereum Blockchain with Apache Flink]]
   * Spark: [[Use Spark to count the number of transactions from files containing Ethereum Blockchain data]]
   * Spark: [[Use HadoopCrytoLedger library as Spark datasource to read Ethereum data]]
-* [[Fetching Blockchain data]] - fetch blockchain data for analysis: Bitcoin, NameCoin, Litecoin etc.
+* [[Fetching Blockchain data]] - fetch blockchain data for analysis: Bitcoin, Ethereum, NameCoin, Litecoin etc.
 * [[Useful Utility functions]] - for analysing Blockchains
 * Recommended practice: ELT HIVE process for analyzing blockchain
 
