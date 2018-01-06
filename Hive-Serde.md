@@ -70,6 +70,8 @@ Note the structure has also AuxPow information, but it is only available in case
 
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-bitcoin
 
+See here for the available options:  https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure
+
 # Use with Ethereum and Altcoin 
 You can create any database in Hive:
 ```
