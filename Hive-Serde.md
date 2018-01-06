@@ -101,6 +101,9 @@ uncleheaders            array<struct<parenthash:binary,unclehash:binary,coinbase
 ```
 Find more examples on how to configure the InputFileFormat via TBLPROPERTIES here: https://github.com/ZuInnoTe/hadoopcryptoledger/tree/master/examples/hive-ethereum
 
+See here for the available options:  https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure
+
+
 # Use
 * See [main wiki page](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki)
 
