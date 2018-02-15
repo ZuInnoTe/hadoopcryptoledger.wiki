@@ -10,7 +10,7 @@ Currently the Hive UDF has the following functionality:
   * hclNamecoinGetNameOperation:  extracts the type of Namecoin operation (e.g. OP_NAME_NEW, OP_NAME_FIRSTUPDATE, OP_NAME_UPDATE or unknown)
 * Ethereum
    * hclEthereumGetTransactionHash: to get the transaction hash of an EthereumTransaction
-   * hclEthereumGetSendAddress: to get the sendaddress (from) for an EthereumTransaction
+   * hclEthereumGetSendAddress: to get the sendaddress (from) for an EthereumTransaction and you need to provide a chainId (1 Mainnet, 2 Morden, 3 Rposten)
    * hclEthereumCalculateChainId: to calculate the chainid of an EthereumTransaction
 
 # Build
@@ -25,9 +25,9 @@ You can build the application by changing to the directory hadoopcryptoledger/hi
 # Deploy
 Before you can deploy the Hive UDF you need to deploy the [[Hive Serde]].
 
-After the build you will find the UDF in ./build/libs/hadoopcryptoledger-hiveudf-1.1.3.jar  Alternatively you can download it from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases). 
+After the build you will find the UDF in ./build/libs/hadoopcryptoledger-hiveudf-1.1.4.jar  Alternatively you can download it from the [release page](https://github.com/ZuInnoTe/hadoopcryptoledger/releases). 
 
-You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-1.1.3.jar) and execute hive. 
+You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-1.1.4.jar) and execute hive. 
 
 Note that you need for the EthereumUDFs (and only for them) the BouncyCastle library (download [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22bcprov-ext-jdk15on%22)). Enter the following line every time you start Hive in this case:
 ```
@@ -36,7 +36,7 @@ add jar /tmp/bcprov-ext-jdk15on-1.58.jar
 
 Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-hiveudf-1.1.3.jar 
+add jar /tmp/hadoopcryptoledger-hiveudf-1.1.4.jar 
 ```
 
 
