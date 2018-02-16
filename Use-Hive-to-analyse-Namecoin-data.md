@@ -4,7 +4,7 @@ Namecoin describes itself as a distributed blockchain based domain name and iden
 Namecoin data has the same data structures as Bitcoin data, but has 1) special output scripts for name operations and 2) by using [merged mining/AuxPOW](https://en.bitcoin.it/wiki/Merged_mining_specification) as an incentive for Bitcoin miners to mine as well Namecoins. Both introduces additional data structures. The first one is addressed by additional methods (cf. [[Useful Utility functions]]) and the second one by supporting reading of AuxPOW information, which needs to be activated that you can properly process Namecoin blockchain data (see [here](https://github.com/ZuInnoTe/hadoopcryptoledger/wiki/Hadoop-File-Format#configure)). Finally, you need to configure the Namecoin network magic instead of the Bitcoin one (cf. [[Support for Altcoins based on Bitcoin]])
 
 # Getting blockchain data
-See here how to fetch [[Namecoin blockchain data|Fetching Namecoin Core Blockchain data]].
+See here how to fetch [[Namecoin blockchain data|Fetching Namecoin Blockchain data]].
 
 After it has been copied you are ready to use the example.
 
