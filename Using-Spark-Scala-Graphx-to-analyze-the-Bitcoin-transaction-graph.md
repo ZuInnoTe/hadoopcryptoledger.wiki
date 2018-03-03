@@ -61,3 +61,5 @@ Understanding the destination of Bitcoin addresses and why they cannot be compar
 Blocks: https://en.bitcoin.it/wiki/Block
 
 Transactions: https://en.bitcoin.it/wiki/Transactions
+
+Heuristics for joining Bitcoin Transactions: Meiklejohn, Sarah; Pomarole, Marjori; McKoy, Damon; Jordan, Grant; Voelker, Geoffrey: "A Fistful of Bitcoins: Characterizing Payments Among Men with No Names" (Extended Abstract), Proceedings of the 2013 conference on Internet Measurement, Barcelona, Spain, 2013
