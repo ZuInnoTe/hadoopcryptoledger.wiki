@@ -26,6 +26,11 @@ You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveserd
 add jar /tmp/hadoopcryptoledger-fileformat-1.1.4.jar 
 add jar /tmp/hadoopcryptoledger-hiveserde-1.1.4.jar 
 ```
+
+Note the order in which you add them to Hive matters!
+
+You can configure them alternatively using the [option hive.aux.jars.path](https://cwiki.apache.org/confluence/display/Hive/AdminManual+Configuration). In this way they are automatically added during startup.
+
 # Use with Bitcoin and Altcoin 
 You can create any database in Hive:
 ```
