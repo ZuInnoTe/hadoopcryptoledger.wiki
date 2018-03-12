@@ -31,12 +31,12 @@ You need to put it into a local directory (e.g. /tmp/hadoopcryptoledger-hiveudf-
 
 Note that you need for the EthereumUDFs (and only for them) the BouncyCastle library (download [here](https://search.maven.org/#search%7Cga%7C1%7Ca%3A%22bcprov-ext-jdk15on%22)). Enter the following line every time you start Hive in this case:
 ```
-add jar /tmp/bcprov-ext-jdk15on-1.58.jar
+add jar /tmp/bcprov-ext-jdk15-on-1.58.jar
 ```
 
 Enter the following line every time you start hive:
 ```
-add jar /tmp/hadoopcryptoledger-hiveudf-1.1.4.jar 
+add jar /tmp/hadoopcryptoledger-hiveudf-1.2.0.jar 
 ```
 
 
